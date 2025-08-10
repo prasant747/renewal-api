@@ -58,7 +58,7 @@ def predict(input_data: RenewalInput):
     prediction = predict_renewal_propensity(data_dict)
     return {
         "renewal_propensity": prediction,
-        "message": "Prediction successful"
+        "message": "Prediction successful, see the prediction value."
     }
 
 
